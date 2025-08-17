@@ -1,0 +1,104 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>PlayArena</title>
+  <style>
+    body {
+      margin: 0;
+      font-family: Arial, sans-serif;
+      background: #1a1a1a;
+      color: white;
+    }
+    header {
+      background: #111;
+      padding: 15px;
+      text-align: center;
+      font-size: 24px;
+      font-weight: bold;
+      color: #ffcc00;
+    }
+    .hero {
+      background: url("https://picsum.photos/1200/400?game") no-repeat center;
+      background-size: cover;
+      height: 300px;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      font-size: 32px;
+      font-weight: bold;
+      color: white;
+      text-shadow: 2px 2px 8px black;
+    }
+    .games {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+      gap: 20px;
+      padding: 20px;
+    }
+    .game-card {
+      background: #222;
+      border-radius: 10px;
+      padding: 15px;
+      text-align: center;
+      box-shadow: 0 4px 8px rgba(0,0,0,0.5);
+    }
+    .game-card img {
+      max-width: 100%;
+      border-radius: 8px;
+    }
+    .btn {
+      display: inline-block;
+      margin-top: 10px;
+      padding: 10px 20px;
+      background: #ffcc00;
+      color: black;
+      border-radius: 5px;
+      text-decoration: none;
+      font-weight: bold;
+    }
+    footer {
+      background: #111;
+      padding: 10px;
+      text-align: center;
+      font-size: 14px;
+      color: #aaa;
+    }
+  </style>
+</head>
+<body>
+  <header>🎮 PlayArena</header>
+
+  <div class="hero">Welcome to PlayArena</div>
+
+  <section class="games">
+    <div class="game-card">
+      <img src="https://picsum.photos/300/200?random=1" alt="Game 1">
+      <h3>Snake Game</h3>
+      <a class="btn" href="https://playsnake.org/" target="_blank">Play</a>
+    </div>
+    <div class="game-card">
+      <img src="https://picsum.photos/300/200?random=2" alt="Game 2">
+      <h3>Tetris</h3>
+      <a class="btn" href="https://tetris.com/play-tetris" target="_blank">Play</a>
+    </div>
+    <div class="game-card">
+      <img src="https://picsum.photos/300/200?random=3" alt="Game 3">
+      <h3>Flappy Bird</h3>
+      <a class="btn" href="https://flappybird.io/" target="_blank">Play</a>
+    </div>
+  </section>
+
+  <section style="text-align:center; padding: 30px;">
+    <h2>Unlock Premium Content</h2>
+    <form action="https://your-stripe-link.com" method="GET">
+      <button class="btn">Buy Game Pass</button>
+    </form>
+  </section>
+
+  <footer>
+    © 2025 PlayArena - All rights reserved
+  </footer>
+</body>
+</html>
